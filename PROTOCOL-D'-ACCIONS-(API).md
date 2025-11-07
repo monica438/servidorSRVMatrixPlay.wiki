@@ -13,7 +13,7 @@
 
 
 ## GESTIÓ DE MISSATGES:
--Al connectar-se,el nom serà enviat en un missatge JSON al server,per registrar-hi a aquest jugador.
+### Al connectar-se,el nom serà enviat en un missatge JSON al server,per registrar-hi a aquest jugador.
 ```json
      {
      "type": "setName"
@@ -21,7 +21,7 @@
      }
 ```
 
--Quan es connecta, el server enviarà un missatge,que retornarà si la creació ha sigut exitosa o no:
+### Quan es connecta, el server enviarà un missatge,que retornarà si la creació ha sigut exitosa o no:
 
 ```json
      {
@@ -37,6 +37,35 @@
      "value" : "Cos de l'error (Ex: nom buit,nom ja escollit...)"
      }
 ```
+
+### Quan hi troba dos jugadors, el  server enviarà un missatge als dos clients que hi formen la partida:
+```json
+     {
+     "type": "emparellat"
+     "jugador1": "jugador1nom"
+     "jugador2": "jugador2Nom"
+     }
+```
+
+### Despres,hi enviarà als clients indicats, un missatge amb l'indicació de que començarà el compte enrere:
+```json
+     {
+     "type": "countdown"
+     "value": 3
+     }
+```
+
+### Quan començi la partida,el server enviarà un missatge amb tota l'informació necessaria:
+
+
+```json
+     {
+     "type": "serverData"
+     "estatPartida": "Jugant,Acabat..."
+     "Jugadors": "nom1,nom2"
+     }
+```
+
 
 
 
