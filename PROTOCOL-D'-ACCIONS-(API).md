@@ -1,6 +1,6 @@
 # INTRODUCCIÓ
 
-* **Aquesta API permet la comunicació entre el servidor central, els clients de joc i la Raspberry Pi, que mostra la partida en una matriu de  LEDs. La comunicació s’estableix mitjançant WebSocket (WSS).
+* Aquesta API permet la comunicació entre el servidor central, els clients de joc i la Raspberry Pi, que mostra la partida en una matriu de  LEDs. La comunicació s’estableix mitjançant WebSocket (WSS).
  
 ## FLUX D'ACCIONS:
 1. El client es connecta al servdor via url amb protocol wss.
