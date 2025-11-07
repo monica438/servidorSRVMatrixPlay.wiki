@@ -1,0 +1,13 @@
+# INTRODUCCIÓ
+
+* **Aquesta API permet la comunicació entre el servidor central, els clients de joc i la Raspberry Pi, que mostra la partida en una matriu de  LEDs. La comunicació s’estableix mitjançant WebSocket (WSS).
+ 
+## FLUX D'ACCIONS:
+1. El client es connecta al servdor via url amb protocol wss.
+2. Al connectar-se,el server rep el nom i envia aquest a la vista d’espera.
+3. Quan hi hagin dos jugadors connectats,el server crearà la partida,començant un compte enrere.
+4. Al crear la partida, el servidor, enviarà constantment “ServerData”, un objecte JSON que conté les dades de la partida,com ara el  tauler,les posicions i resta.
+5. El server actualitzarà la posicio de la bola,enviant-ho a la RPI, per que aquesta mostri els camvis.
+6. Quan un jugador fica un gol, s’actualitzarà el missatge corresponent i l'enviarà de nou.
+7. Al finalitzar,s’enviarà un missatge de fi de partida,amb el guanyador,el perdedor,i es tornarà els clients a la vista de login.
+
