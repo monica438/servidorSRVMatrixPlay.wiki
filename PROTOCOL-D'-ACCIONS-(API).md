@@ -11,3 +11,12 @@
 6. Quan un jugador fica un gol, s’actualitzarà el missatge corresponent i l'enviarà de nou.
 7. Al finalitzar,s’enviarà un missatge de fi de partida,amb el guanyador,el perdedor,i es tornarà els clients a la vista de login.
 
+
+## GESTIÓ DE MISSATGES:
+-Al connectar-se,el nom serà enviat en un missatge JSON al server,per registrar-hi a aquest jugador.
+`{"type", "setName" "value", NomDelClient}`
+
+
+
+ 
+
