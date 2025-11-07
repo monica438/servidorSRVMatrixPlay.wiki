@@ -16,11 +16,30 @@
 -Al connectar-se,el nom serà enviat en un missatge JSON al server,per registrar-hi a aquest jugador.
 ```json
      {
-     "type", "setName"
-     "value", NomDelClient
-}
-
+     "type": "setName"
+     "value": "NomDelClient"
+     }
 ```
+
+-Quan es connecta, el server enviarà un missatge,que retornarà si la creació ha sigut exitosa o no:
+
+```json
+     {
+     "_comentari": "Si es exitòs",
+     "type" : "RegistreOk"
+     "value": "Benvingut, {nom}"
+     }
+
+
+     {
+     "_comentari": "Si ha fallat",
+     "type"  : "error"
+     "value" : "Cos de l'error (Ex: nom buit,nom ja escollit...)"
+     }
+```
+
+
+
 
 
 
