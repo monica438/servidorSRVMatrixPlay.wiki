@@ -14,7 +14,14 @@
 
 ## GESTIÓ DE MISSATGES:
 -Al connectar-se,el nom serà enviat en un missatge JSON al server,per registrar-hi a aquest jugador.
-`{"type", "setName" "value", NomDelClient}`
+```json
+     {
+     "type", "setName"
+     "value", NomDelClient
+}
+
+```
+
 
 
 
