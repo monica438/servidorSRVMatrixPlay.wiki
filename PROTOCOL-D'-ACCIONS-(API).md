@@ -42,12 +42,12 @@
 ```json
      {
      "type": "emparellat"
-     "jugador1": "jugador1nom"
-     "jugador2": "jugador2Nom"
+     "jugador1": "NomJugador1"
+     "jugador2": "NomJugador2"
      }
 ```
 
-### Despres,hi enviarà als clients indicats, un missatge amb l'indicació de que començarà el compte enrere:
+### Abans de començar la partida, el servidor envia el compte enrere:
 ```json
      {
      "type": "countdown"
@@ -60,18 +60,35 @@
 
 ```json
      {
-     "type": "serverData"
-     "estatPartida": "Jugant,Acabat..."
-     "Jugadors": "nom1,nom2"
+     "type": "jocData"
+     "estatPartida": "Jugant"
+     "Jugadors": ["Jugador1,Jugador2"]
+>    "board": [
+>      [0, 0, 0, 0, 0, 0, 0, 0],
+>      [0, 1, 0, 0, 0, 0, 0, 0],
+>      [0, 1, 0, 0, 0, 0, 0, 0],
+>      [0, 1, 0, 3, 0, 0, 0, 0]
+>      [0, 0, 0, 0, 0, 0, 2, 0]
+>      [0, 0, 0, 0, 0, 0, 2, 0]
+>      [0, 0, 0, 0, 0, 0, 0, 0]
+>      [0, 0, 0, 0, 0, 0, 0, 0]
+>    ],
+     "J1Punts": "1"
+     "J2Punts": "0"
+   
      }
 ```
 
+### CLARIFICACIONS:
+* 0: es buit
+* 1: es la pala vermella
+* 2: es la pala negre
+* 3: es la pilota
 
-
-
-
-
-
-
- 
-
+### Al acabar la partida,s'enviarà un missatge als jugadors d'aquesta:
+```json
+     {
+     "type": "PartidaFinalitzada"
+     "guanyador": "nomGuanyador/EMPAT"
+     }
+```
