@@ -6,7 +6,7 @@
 1. El client es connecta al servdor via url amb protocol wss.
 2. Al connectar-se,el server rep el nom i envia aquest a la vista d’espera.
 3. Quan hi hagin dos jugadors connectats,el server crearà la partida,començant un compte enrere.
-4. Al crear la partida, el servidor, enviarà constantment “ServerData”, un objecte JSON que conté les dades de la partida,com ara el  tauler,les posicions i resta.
+4. Al crear la partida, el servidor, enviarà constantment “jocData”, un objecte JSON que conté les dades de la partida,com ara el  tauler,les posicions i resta.
 5. El server actualitzarà la posicio de la bola,enviant-ho a la RPI, per que aquesta mostri els camvis.
 6. Quan un jugador fica un gol, s’actualitzarà el missatge corresponent i l'enviarà de nou.
 7. Al finalitzar,s’enviarà un missatge de fi de partida,amb el guanyador,el perdedor,i es tornarà els clients a la vista de login.
@@ -38,15 +38,6 @@
      }
 ```
 
-### Quan hi troba dos jugadors, el  server enviarà un missatge als dos clients que hi formen la partida:
-```json
-     {
-     "type": "emparellat"
-     "jugador1": "NomJugador1"
-     "jugador2": "NomJugador2"
-     }
-```
-
 ### Abans de començar la partida, el servidor envia el compte enrere:
 ```json
      {
@@ -66,9 +57,9 @@
      "J1Punts": "1"
      "J2Punts": "0"
      "objectsList": [
-      {"id":"Pala1","x":0,"y":3,"cols":1,"rows":3,"color":"RED"},
-      {"id":"Pala2","x":7,"y":3,"cols":1,"rows":3,"color":"BLACK"},
-      {"id":"Bola0","x":4,"y":4,"cols":1,"rows":1,"color":"WHITE"}
+      {"id":"Pala1","x":0,"y":300,"ancho":30,",alto":60,"color":"RED"},
+
+{"id":"Pala2","x":0,"y":300,"ancho":30,",alto":60,"color":"BLACK"},{"id":"Bola0","x":200,"y":300",ancho":10,"alto":10,"color":"WHITE"}
   ]
      }
 ```
