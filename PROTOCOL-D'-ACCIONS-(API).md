@@ -75,7 +75,11 @@
      ],
      "J1Punts": "1"
      "J2Punts": "0"
-   
+     "objectsList": [
+      {"id":"Pala1","x":0,"y":3,"cols":1,"rows":3,"color":"RED"},
+      {"id":"Pala2","x":7,"y":3,"cols":1,"rows":3,"color":"BLACK"},
+      {"id":"Bola0","x":4,"y":4,"cols":1,"rows":1,"color":"WHITE"}
+  ]
      }
 ```
 
