@@ -57,9 +57,9 @@
      "J1Punts": "1"
      "J2Punts": "0"
      "objectsList": [
-      {"id":"Pala1","x":0,"y":300,"width":30,",height":60,"color":"RED"},
-      {"id":"Pala2","x":0,"y":300,"width":30,",height":60,"color":"BLACK"},
-      {"id":"Bola0","x":200,"y":300",width":10,"height":10,"color":"WHITE"}
+      {"id":"Pala1","x":0,"y":300,"amplada":30,",alcada":60,"color":"RED"},
+      {"id":"Pala2","x":0,"y":300,"amplada":30,",alcada":60,"color":"BLACK"},
+      {"id":"Bola0","x":200,"y":300",amplada":10,"alcada":10,"color":"WHITE"}
   ]
      }
 ```
