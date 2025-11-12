@@ -73,12 +73,6 @@
      }
 ```
 
-### CLARIFICACIONS:
-* 0: es buit
-* 1: es la pala vermella
-* 2: es la pala negre
-* 3: es la pilota
-
 ### Al acabar la partida,s'enviarà un missatge als jugadors d'aquesta:
 ```json
      {
